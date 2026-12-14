@@ -1,0 +1,26 @@
+[
+	{
+		"name": "Food",
+		"description": "",
+		"parent": "",
+		"slug": "food"
+	},
+	{
+		"name": "Drinks",
+		"description": "",
+		"parent": "",
+		"slug": "drinks"
+	},
+	{
+		"name": "Breakfasts",
+		"description": "Morning dishes with homestyle flavors, moderate portions, and fresh sides.",
+		"parent": "food",
+		"slug": "breakfasts"
+	},
+	{
+		"name": "Coffee",
+		"description": "Classic espresso-based drinks with a clean taste and silky milk. They go well with breakfast.",
+		"parent": "drinks",
+		"slug": "coffee"
+	}
+]

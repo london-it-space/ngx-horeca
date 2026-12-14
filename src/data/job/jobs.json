@@ -1,0 +1,554 @@
+[
+	{
+		"slug": "restaurant-manager",
+		"title": "Restaurant manager",
+		"department": "Management",
+		"summary": "A leadership role responsible for daily restaurant operations, team coordination, service quality, and guest satisfaction.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time",
+		"schedule": "Shift schedule",
+		"salary": "Competitive monthly pay",
+		"experience": "2+ years in hospitality management",
+		"level": "Senior",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Coordinate daily restaurant operations and service flow",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Lead daily restaurant operations",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "front-desk-receptionist",
+		"title": "Front desk receptionist",
+		"department": "Hotel",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time",
+		"schedule": "Shift schedule",
+		"salary": "Competitive monthly pay",
+		"experience": "Hospitality experience preferred",
+		"level": "Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Welcome guests and manage check-in and check-out",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Manage check-in and check-out",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "waiter",
+		"title": "Waiter",
+		"department": "Restaurant",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Shift schedule",
+		"salary": "Hourly pay plus tips",
+		"experience": "Experience preferred, training possible",
+		"level": "Junior / Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Welcome guests and help them choose from the menu",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Serve guests during breakfast, lunch, or dinner",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "bartender",
+		"title": "Bartender",
+		"department": "Bar",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Evening and weekend shifts",
+		"salary": "Hourly pay plus tips",
+		"experience": "1+ year preferred",
+		"level": "Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Prepare alcoholic and non-alcoholic drinks",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Prepare cocktails, wine, beer, and soft drinks",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "barista",
+		"title": "Barista",
+		"department": "Cafe",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Morning and day shifts",
+		"salary": "Hourly pay plus tips",
+		"experience": "Experience preferred, training possible",
+		"level": "Junior / Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Prepare espresso, cappuccino, latte, tea, and seasonal drinks",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Prepare coffee and seasonal drinks",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "chef",
+		"title": "Chef",
+		"department": "Kitchen",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time",
+		"schedule": "Shift schedule",
+		"salary": "Competitive monthly pay",
+		"experience": "2+ years in kitchen work",
+		"level": "Middle / Senior",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Prepare dishes according to recipes and service standards",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Varied daily tasks"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Prepare dishes for daily service",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "kitchen-assistant",
+		"title": "Kitchen assistant",
+		"department": "Kitchen",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Shift schedule",
+		"salary": "Hourly or monthly pay",
+		"experience": "No experience required",
+		"level": "Entry level",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Help with washing, cutting, and basic food preparation",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Good first role in HoReCa",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Support chefs with preparation",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "housekeeper",
+		"title": "Housekeeper",
+		"department": "Hotel",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Morning and day shifts",
+		"salary": "Hourly or monthly pay",
+		"experience": "Experience preferred, training possible",
+		"level": "Junior / Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Clean and prepare hotel rooms for guest arrival",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Prepare rooms for guest arrival",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "dishwasher",
+		"title": "Dishwasher",
+		"department": "Kitchen",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Shift schedule",
+		"salary": "Hourly pay",
+		"experience": "No experience required",
+		"level": "Entry level",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Wash dishes, glasses, cutlery, and kitchen tools",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Experience with building maintenance is preferred",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"No experience required",
+			"Varied daily tasks",
+			"Flexible schedule may be available",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Keep dishes and tools clean",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "event-coordinator",
+		"title": "Event coordinator",
+		"department": "Events",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time",
+		"schedule": "Flexible event schedule",
+		"salary": "Competitive monthly pay",
+		"experience": "1+ year in events or hospitality",
+		"level": "Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Process event inquiries and prepare basic offers",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Coordinate banquets and private events",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "spa-attendant",
+		"title": "Spa attendant",
+		"department": "Spa",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Shift schedule",
+		"salary": "Hourly or monthly pay",
+		"experience": "Experience preferred, training possible",
+		"level": "Junior / Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Welcome spa guests and explain basic rules",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Flexible schedule may be available",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Support sauna, hammam, or relax zone guests",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	},
+	{
+		"slug": "maintenance-technician",
+		"title": "Maintenance technician",
+		"department": "Operations",
+		"summary": "Daily work with the team and with the venue's guests.",
+		"location": "Kamianets-Podilskyi",
+		"employmentType": "Full-time / Part-time",
+		"schedule": "Flexible schedule",
+		"salary": "Competitive pay",
+		"experience": "Technical experience required",
+		"level": "Middle",
+		"workFormat": "On-site",
+		"applyUrl": "/socials",
+		"applyLabel": "Contact hiring team",
+		"contactEmail": "",
+		"contactPhone": "",
+		"responsibilities": [
+			"Handle minor repairs around the property",
+			"Check lighting, plumbing, furniture, and equipment",
+			"Respond to urgent maintenance requests",
+			"Support safe operation of hotel, restaurant, and spa areas",
+			"Track repair needs and report larger issues"
+		],
+		"requirements": [
+			"Practical repair and technical skills",
+			"Responsible attitude toward safety",
+			"Ability to react quickly to issues",
+			"Experience with building maintenance is preferred"
+		],
+		"benefits": [
+			"Stable practical work",
+			"Varied daily tasks",
+			"Important role in guest comfort and safety",
+			"Flexible schedule may be available"
+		],
+		"body": [
+			"This role keeps the venue's work in order and keeps guests and staff comfortable.",
+			"It suits someone who works responsibly, talks calmly, and keeps a cool head during busy hours.",
+			"When this role is done well, service is better and the team has an easier time."
+		],
+		"highlights": [
+			"Support daily property repairs",
+			"Keep guest areas safe and functional",
+			"React to urgent technical issues"
+		]
+	}
+]

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-startup-language="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>Horeca | website template for restaurants, cafes, hotels, and delivery</title>
+		<base href="/" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<script>
+			try {
+				const storedMode = localStorage.getItem('theme.mode');
+				const preferredMode = storedMode === 'dark' || storedMode === 'light' ? storedMode : 'light';
+				document.documentElement.setAttribute('data-mode', preferredMode);
+			} catch {}
+		</script>
+
+		<meta
+			name="description"
+			content="Horeca is a ready website template for restaurants, cafes, hotels, bars, food delivery, and catering. Present menus, photos, contacts, reservations, events, offers, and social channels on a fast SEO-friendly website."
+		/>
+		<meta name="keywords" content="Horeca, restaurant, cafe, hotel, bar, food delivery, catering, menu, booking, events, offers, HoReCa website, restaurant website" />
+		<meta name="author" content="Horeca" />
+		<meta name="robots" content="index, follow, max-image-preview:large" />
+		<!-- Light --c-bg-primary (the page background); the app updates it to the active mode. -->
+		<meta name="theme-color" content="#f3f4f7" />
+
+		<meta itemprop="name" content="Horeca" />
+		<meta itemprop="description" content="Horeca is a ready website template for restaurants, cafes, hotels, bars, food delivery, and catering. Present menus, photos, contacts, reservations, events, offers, and social channels on a fast SEO-friendly website." />
+		<meta itemprop="image" content="https://horeca.londonit.space/images/hospitality-table.webp" />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Horeca" />
+		<meta property="og:locale" content="en_GB" />
+		<meta property="og:url" content="https://horeca.londonit.space/" />
+		<meta property="og:title" content="Horeca | website template for restaurants, cafes, hotels, and delivery" />
+		<meta property="og:description" content="Horeca is a ready website template for restaurants, cafes, hotels, bars, food delivery, and catering. Present menus, photos, contacts, reservations, events, offers, and social channels on a fast SEO-friendly website." />
+		<meta property="og:image" content="https://horeca.londonit.space/images/hospitality-table.webp" />
+
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Horeca | website template for restaurants, cafes, hotels, and delivery" />
+		<meta name="twitter:description" content="Horeca is a ready website template for restaurants, cafes, hotels, bars, food delivery, and catering. Present menus, photos, contacts, reservations, events, offers, and social channels on a fast SEO-friendly website." />
+		<meta name="twitter:image" content="https://horeca.londonit.space/images/hospitality-table.webp" />
+		<meta name="twitter:image:src" content="https://horeca.londonit.space/images/hospitality-table.webp" />
+
+		<link rel="canonical" href="https://horeca.londonit.space/" />
+		<link rel="icon" type="image/png" href="favicon.png" />
+
+		<!-- Org font from the org theme (--ff-base). -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
+		<!-- Startup screen (ngx-ui provideStartup): decide before first paint whether to cover the page. -->
+		<script>
+			(function () {
+				var root = document.documentElement;
+				var show = root.getAttribute('data-startup') === 'always';
+				if (!show) {
+					try {
+						// ngx-translate saves the language through the ngx-core store, which prefixes keys
+						// with 'waStore' by default (provideNgxCore({ store: { prefix } })).
+						var language = localStorage.getItem('waStoretranslate.language');
+						var base = root.getAttribute('data-startup-language');
+						show = !!language && !!base && language !== base;
+					} catch (e) {}
+				}
+				if (show) {
+					root.classList.add('wstartup-pending');
+					// Safety net in case the app bundle never starts.
+					setTimeout(function () {
+						root.classList.remove('wstartup-pending');
+					}, 15000);
+				}
+			})();
+		</script>
+	</head>
+	<body>
+		<div id="wstartup" class="wstartup" role="status" aria-live="polite">
+			<div class="wstartup__content">
+				<div class="wstartup__halo">
+					<img class="wstartup__logo" src="logo.png" alt="" width="128" height="128" />
+				</div>
+				<span class="wstartup__label">Loading</span>
+			</div>
+		</div>
+		<app-root></app-root>
+	</body>
+</html>

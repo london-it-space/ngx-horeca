@@ -1,0 +1,68 @@
+[
+	{
+		"slug": "chef-table-seasonal-evening",
+		"title": "Chef table seasonal evening",
+		"summary": "A hosted dinner format for guests who want a slower evening built around a tasting menu, paired drinks, and direct attention from the kitchen team.",
+		"dateLabel": "June 20, 2026",
+		"timeLabel": "18:30",
+		"location": "Main dining hall",
+		"format": "Private dining",
+		"capacity": "Up to 24 guests",
+		"ctaLabel": "Ask about booking",
+		"ctaHref": "/socials",
+		"body": [
+			"A flexible format for tastings, small celebrations, and private dinners. There is enough time between courses to talk, and the menu stays clear.",
+			"Guests get a seasonal menu, a separate seating plan, and an agreed pace between courses. The format can be adapted for small brand gatherings, birthdays, or hospitality presentations.",
+			"Before confirming, the team can go over dietary needs, timing, and room layout with you, so this page is a convenient place to start an inquiry."
+		],
+		"highlights": [
+			"Seasonal multi-course menu",
+			"Dedicated service flow for private groups",
+			"Flexible setup for celebrations or brand hosting"
+		]
+	},
+	{
+		"slug": "family-brunch-weekend",
+		"title": "Family brunch weekend",
+		"summary": "A relaxed weekend brunch for families and friends with simple dishes, warm drinks, desserts, and comfortable seating.",
+		"dateLabel": "July 5, 2026",
+		"timeLabel": "11:00",
+		"location": "Restaurant terrace",
+		"format": "Family brunch",
+		"capacity": "Up to 40 guests",
+		"ctaLabel": "Reserve a table",
+		"ctaHref": "/socials",
+		"body": [
+			"A brunch for guests who want an easy weekend visit without a formal celebration. The atmosphere is relaxed and family-friendly, and works for all ages.",
+			"The menu can include breakfast dishes, light mains, desserts, coffee, tea, and seasonal drinks. Seating can be arranged for couples, families, or small groups of friends.",
+			"The event can run regularly: it brings guests in during the day and gives regulars a simple reason to come on weekends."
+		],
+		"highlights": [
+			"Comfortable weekend format for families",
+			"Coffee, desserts, and light dishes",
+			"Good for regular repeat visits"
+		]
+	},
+	{
+		"slug": "spa-relax-evening",
+		"title": "Spa relax evening",
+		"summary": "A calm evening focused on sauna, hammam, pool time, quiet rest, and light refreshments for small groups.",
+		"dateLabel": "August 14, 2026",
+		"timeLabel": "19:00",
+		"location": "Spa and relax zone",
+		"format": "Wellness evening",
+		"capacity": "Up to 12 guests",
+		"ctaLabel": "Ask about spa time",
+		"ctaHref": "/socials",
+		"body": [
+			"For guests who want to slow down after a busy week and spend a quiet evening in the relax zone. Suitable for friends, couples, or small private groups.",
+			"The format may include sauna or hammam time, access to rest areas, light drinks, and a calm service rhythm. The exact setup can be adjusted to the available facilities.",
+			"Before booking, guests can confirm time slots, guest capacity, spa rules, and optional refreshments with the team."
+		],
+		"highlights": [
+			"Quiet wellness format for small groups",
+			"Sauna, hammam, or pool options",
+			"Good for private evening relaxation"
+		]
+	}
+]
